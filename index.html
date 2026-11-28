@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>افتح نزل</title>
+<style>
+:root{--cobalt:#1F3FA8;--linen:#F4EFE6;--ink:#14161F}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--linen);color:var(--ink);font-family:-apple-system,"SF Arabic","Geeza Pro",Tahoma,sans-serif;padding:24px 16px;text-align:center}
+.card{max-width:420px;width:100%}
+h1{color:var(--cobalt);font-size:40px;margin:0 0 8px}
+p{line-height:1.7;margin:0 0 20px}
+a.btn{display:block;background:var(--cobalt);color:#fff;text-decoration:none;font-size:20px;font-weight:700;padding:16px;border-radius:16px;margin-bottom:16px}
+code{display:block;direction:ltr;word-break:break-all;background:#fff;border-radius:12px;padding:12px;font-size:13px;user-select:all}
+small{display:block;margin-top:16px;opacity:.75;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>نزل</h1>
+<p>دا يفتح التطبيق بـ Expo Go…</p>
+<a class="btn" id="open" href="exp://u.expo.dev/4aeea816-70af-4d59-8268-605009bb0a8c?channel-name=preview&amp;runtime-version=exposdk:58.0.0">افتح التطبيق</a>
+<p>إذا ما انفتح، نزّل تطبيق Expo Go من App Store وارجع اضغط الزر.</p>
+<a class="btn" style="background:#fff;color:var(--cobalt)" href="https://apps.apple.com/app/expo-go/id982107779">تنزيل Expo Go</a>
+<small>أو انسخ هذا الرابط والصقه بـ Safari:</small>
+<code>exp://u.expo.dev/4aeea816-70af-4d59-8268-605009bb0a8c?channel-name=preview&amp;runtime-version=exposdk:58.0.0</code>
+</div>
+<script>
+setTimeout(function(){location.href=document.getElementById('open').href},300);
+</script>
+</body>
+</html>
